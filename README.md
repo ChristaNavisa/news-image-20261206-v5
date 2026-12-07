@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/news-image-20261206.svg)
+![rank](https://make.fun/badge/news-image-20261206/ChristaNavisa/news-image-20261206-v5/rank.svg)
+![reward](https://make.fun/badge/news-image-20261206/ChristaNavisa/news-image-20261206-v5/reward.svg)
+
+Entry for the [make.fun competition](https://make.fun/bounty/news-image-20261206).
+
 # Sunday 6 December 2026 — The World in One Day
 
 ![make.fun badge](https://make.fun/badge)
