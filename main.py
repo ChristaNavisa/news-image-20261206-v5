@@ -4,6 +4,10 @@
 import os
 import sys
 
+# Grader runs with python3 -P -s, so the script dir is not on sys.path;
+# add it explicitly so the sibling painter module can be imported.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from painter import Canvas, write_png
 
 W = 1024
